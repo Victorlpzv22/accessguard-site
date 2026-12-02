@@ -30,11 +30,11 @@
       and is eligible for the <strong>Runs on Atlassian</strong> program. AccessGuard does not
       operate external servers, third-party databases, analytics trackers, or outbound network calls.
     </p>
-    <h2>1. Data Stored Inside Your Atlassian Tenant</h2>
-    <p>All app data is stored exclusively inside Atlassian Forge Storage (KVS) scoped to your Jira Cloud site:</p>
+    <h2>1. Data Stored Inside Your Atlassian Tenant (No PII Stored)</h2>
+    <p>All app data is stored exclusively inside Atlassian Forge Storage (KVS) scoped to your Jira Cloud site. AccessGuard does <strong>not</strong> store user names, email addresses, or personal data—only opaque Atlassian <code>accountId</code> identifiers:</p>
     <ul>
-      <li>Grant metadata: project ID/key, role ID/name, Atlassian <code>accountId</code>, display name, reason text, creation/expiration timestamps, and status.</li>
-      <li>Audit trail records: timestamp, action type, actor <code>accountId</code>, target <code>accountId</code>, project key, role name, and reason.</li>
+      <li>Grant metadata: project ID/key, role ID/name, opaque Atlassian <code>accountId</code>, reason text, creation/expiration timestamps, and status.</li>
+      <li>Audit trail records: timestamp, action type, opaque actor <code>accountId</code>, opaque target <code>accountId</code>, project key, role name, and reason.</li>
       <li>Access review session counters (project key, confirmed count, revoked count).</li>
     </ul>
     <h2>2. Zero External Data Transfers</h2>

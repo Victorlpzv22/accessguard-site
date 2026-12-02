@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy Policy — AccessGuard for Jira Cloud</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <nav class="nav">
+      <a class="brand" href="index.html">
+        <img src="logo.svg" alt="AccessGuard logo" width="28" height="28" />
+        AccessGuard
+      </a>
+      <div class="nav-links">
+        <a href="index.html">Overview</a>
+        <a href="docs.html">Docs &amp; Support</a>
+        <a href="security.html">Trust &amp; Security</a>
+        <a class="active" href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms</a>
+      </div>
+    </nav>
+  </header>
+  <main>
+    <span class="badge">Effective Date: December 2, 2026</span>
+    <h1>Privacy Policy</h1>
+    <p>
+      AccessGuard for Jira Cloud ("AccessGuard") is built 100% on <strong>Atlassian Forge</strong>
+      and is eligible for the <strong>Runs on Atlassian</strong> program. AccessGuard does not
+      operate external servers, third-party databases, analytics trackers, or outbound network calls.
+    </p>
+    <h2>1. Data Stored Inside Your Atlassian Tenant</h2>
+    <p>All app data is stored exclusively inside Atlassian Forge Storage (KVS) scoped to your Jira Cloud site:</p>
+    <ul>
+      <li>Grant metadata: project ID/key, role ID/name, Atlassian <code>accountId</code>, display name, reason text, creation/expiration timestamps, and status.</li>
+      <li>Audit trail records: timestamp, action type, actor <code>accountId</code>, target <code>accountId</code>, project key, role name, and reason.</li>
+      <li>Access review session counters (project key, confirmed count, revoked count).</li>
+    </ul>
+    <h2>2. Zero External Data Transfers</h2>
+    <p>
+      AccessGuard declares zero external egress domains in its Forge manifest. Customer data never
+      leaves Atlassian's cloud infrastructure and is never shared with or sold to third parties.
+    </p>
+    <h2>3. Data Retention &amp; Deletion</h2>
+    <p>
+      Audit and grant records remain in your Atlassian Forge Storage until you uninstall the app
+      from your Jira Cloud site. Uninstalling the app triggers Atlassian's standard Forge storage
+      retention and deletion lifecycle.
+    </p>
+    <h2>4. GDPR &amp; Contact</h2>
+    <p>
+      For privacy inquiries, data subject requests, or support, contact:
+      <a href="mailto:victorlopezvalero2001@gmail.com">victorlopezvalero2001@gmail.com</a>.
+    </p>
+  </main>
+  <footer>
+    AccessGuard for Jira Cloud &middot;
+    <a href="index.html">Overview</a>
+    <a href="security.html">Security</a>
+    <a href="docs.html">Docs &amp; Support</a>
+    <a href="terms.html">Terms</a>
+  </footer>
+</body>
+</html>
